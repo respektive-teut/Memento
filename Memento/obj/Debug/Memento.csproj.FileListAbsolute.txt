@@ -1,0 +1,10 @@
+D:\колледж\КПЗ\Memento\Memento\bin\Debug\Memento.exe.config
+D:\колледж\КПЗ\Memento\Memento\bin\Debug\Memento.exe
+D:\колледж\КПЗ\Memento\Memento\bin\Debug\Memento.pdb
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.csproj.AssemblyReference.cache
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.Form1.resources
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.Properties.Resources.resources
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.csproj.GenerateResource.cache
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.csproj.CoreCompileInputs.cache
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.exe
+D:\колледж\КПЗ\Memento\Memento\obj\Debug\Memento.pdb
